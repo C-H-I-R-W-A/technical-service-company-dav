@@ -342,7 +342,7 @@ font-weight: 700px;
         box-shadow: 20px 15px 35px rgba(0, 0, 0, 0.8);
     }
     .contact{
-        background-image: url(im.jpg);
+        background-image: url(im.JPG);
         background-size: cover;
         box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.8);
         width: 100%;
@@ -428,3 +428,31 @@ font-weight: 700px;
         flex-direction: column;
       }
     }
+/* Media Queries pour le Responsive Design */
+@media (max-width: 991px){
+    header, header.sticky {
+        padding: 10px 20px;
+    }
+    .navbar {
+        /* Masquer la navbar pour le menu burger sur mobile */
+        display: none; 
+    }
+    .banniere .content h2 {
+        font-size: 2.5em;
+    }
+    section {
+        padding: 50px 20px;
+    }
+    .row {
+        flex-direction: column;
+    }
+    .row .col50 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .row .col50 img {
+        height: auto;
+        max-height: 400px;
+    }
+    /* Les grilles gèrent le responsive, pas besoin de trop de modifications pour .services et .Testimony */
+}
